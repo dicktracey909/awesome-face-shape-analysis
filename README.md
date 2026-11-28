@@ -24,7 +24,7 @@ Maintained by [The Face Report](https://thefacereport.com) — free AI-powered f
 - [Books](#books)
 - [YouTube](#youtube)
 - [Communities](#communities)
-- [Contributing](#contributing)
+- [Further Reading](#further-reading)
 
 ---
 
@@ -41,7 +41,7 @@ Tools that classify your face shape (oval, round, square, heart, diamond, oblong
 
 ### Why Face Shape Matters
 
-Your face shape affects which hairstyles, glasses frames, hats, and even makeup techniques will look best on you. The six most common shapes — oval, round, square, heart, diamond, and oblong — each have different dominant proportions. The goal isn't to "fix" your shape, but to work with it. [Face shape and hairstyle guide →](https://thefacereport.com/guides/face-shape-hairstyle)
+Your face shape affects which hairstyles, glasses frames, hats, and even makeup techniques will look best on you. The six most common shapes — oval, round, square, heart, diamond, and oblong — each have different dominant proportions. The goal isn't to "fix" your shape, but to work with it.
 
 ---
 
@@ -54,7 +54,7 @@ Measure bilateral symmetry by comparing left and right sides of the face.
 
 ### About Facial Symmetry
 
-Perfect symmetry doesn't exist in nature — and isn't necessarily more attractive. Research shows slight asymmetry is normal and often unnoticeable. Most people overestimate their own asymmetry due to the Mere Exposure Effect (seeing your mirror-flipped face feels "wrong"). [How to improve facial symmetry →](https://thefacereport.com/guides/improve-facial-symmetry)
+Perfect symmetry doesn't exist in nature — and isn't necessarily more attractive. Research shows slight asymmetry is normal and often unnoticeable. Most people overestimate their own asymmetry due to the Mere Exposure Effect (seeing your mirror-flipped face feels "wrong").
 
 ---
 
@@ -71,7 +71,7 @@ Measure how facial proportions compare to the golden ratio (1.618:1).
 
 ## Full Facial Analysis
 
-Comprehensive tools that combine multiple measurements — shape, symmetry, ratios, and overall harmony.
+Tools that combine multiple measurements: shape, symmetry, ratios, and overall harmony.
 
 - [The Face Report — Full AI Analysis](https://thefacereport.com/tools/full-analysis) - Complete analysis covering face shape, symmetry, proportions, and harmony with personalized recommendations for skincare, exercise, and styling. 478-landmark precision.
 - [The Face Report — Facial Ratios Calculator](https://thefacereport.com/tools/facial-ratios) - Measures 11 key facial ratios including FWHR (facial width-to-height ratio), midface ratio, and eye spacing. Compares against established aesthetic standards.
@@ -80,6 +80,7 @@ Comprehensive tools that combine multiple measurements — shape, symmetry, rati
 - [The Attractiveness Test](https://theattractivenesstest.com/) - Scores facial attractiveness out of 10 from 478 landmarks with a per-metric breakdown and its limitations stated on the same screen. Includes [how attractive am I](https://theattractivenesstest.com/how-attractive-am-i), a [1-10 scale explainer](https://theattractivenesstest.com/attractiveness-scale), a [facial harmony test](https://theattractivenesstest.com/facial-harmony-test) and a [PSL scale page](https://theattractivenesstest.com/psl-scale). No upload, no account, nothing for sale.
 - [QOVES Studio](https://www.qoves.com/) - Paid facial aesthetics consultancy with AI-driven assessment. Used by cosmetic surgery clinics.
 - [PerfectCorp Business Face Analyzer](https://www.perfectcorp.com/business/showcase/face-analyzer) - Enterprise-grade face analysis for shape, ratio, colors, and symmetry.
+- [LooksLab](https://www.lookslab.app/tools) - Free browser tools for face shape, symmetry, golden ratio, canthal tilt, attractiveness and PSL scale, built on 478 MediaPipe landmarks. Photos stay on the device.
 
 ---
 
@@ -114,13 +115,12 @@ Matching hair, makeup, and clothing colors to your natural undertone and contras
 
 Generative tools that show you a possible change before you commit to it.
 
-- [Hairstyle Pack](https://thefacereport.com/tools/hairstyle-pack) - Six AI-generated hairstyles matched to your detected face shape, from one photo. Useful before a salon visit.
+- [The Face Report — AI Hairstyle Changer](https://thefacereport.com/tools/ai-hairstyle-changer) - Try haircuts matched to your detected face shape on your own photo. Useful before a salon visit.
 - [Glow-Up Pack](https://thefacereport.com/tools/glow-up) - AI transformation preview showing a realistic version of yourself after grooming, styling, and skincare changes.
 - [Time Machine](https://thefacereport.com/tools/time-machine) - Renders you roughly 10 years younger and 10 years older from a single photo.
 - [Procedure Preview](https://thefacereport.com/tools/procedure-preview) - Visualizes a cosmetic treatment result on your own face before booking a consultation.
 - [Custom Studio](https://thefacereport.com/tools/studio) - Freeform AI editor for designing your own look — hair, facial hair, styling — on your photo.
 - [Hairstyle AI](https://www.hairstyleai.com/) - AI hairstyle try-on generating new cuts and colors from an uploaded photo.
-- [Fotor AI Hairstyle Changer](https://www.fotor.com/features/ai-hairstyle-changer/) - Free browser-based hairstyle changer with a large style library.
 
 ---
 
@@ -128,10 +128,10 @@ Generative tools that show you a possible change before you commit to it.
 
 Face analysis tools for iOS and Android.
 
-- [Beauty Scanner — Face Analyzer](https://apps.apple.com/us/app/beauty-scanner-face-analyzer/id1249757954) - Golden ratio mask, attractiveness score, face reading, and beauty tips. iOS & Android.
+- [BeautyScan](https://apps.apple.com/us/app/beautyscan-ai-beauty-scanner/id1249757954) - Golden ratio mask, attractiveness score, face reading, and beauty tips. iOS & Android.
 - [Golden Ratio: Face Symmetry](https://apps.apple.com/us/app/golden-ratio-face-symmetry/id1184258928) - Uses Phi 1.618 golden ratio mask to analyze facial feature alignment. iOS.
-- [Face Balance Score](https://apps.apple.com/us/app/face-balance-score-facescore/id1535773011) - AI-powered golden ratio analysis with hairstyle and makeup recommendations. iOS.
-- [FaceApp](https://apps.apple.com/us/app/faceapp-ai-face-editor/id1180884341) - Popular face editing app with symmetry features. iOS & Android.
+- [Golden Ratio Face Analyzer AI](https://apps.apple.com/us/app/golden-ratio-face-analyzer-ai/id1535773011) - AI-powered golden ratio analysis with hairstyle and makeup recommendations. iOS.
+- [FaceApp](https://apps.apple.com/us/app/faceapp-perfect-face-editor/id1180884341) - Popular face editing app with symmetry features. iOS & Android.
 
 ---
 
@@ -141,9 +141,8 @@ Choosing the right hairstyle for your face shape is one of the most practical ap
 
 - [The Face Report — Face Shape & Hairstyle Guide](https://thefacereport.com/guides/face-shape-hairstyle) - Covers 7 face shapes with specific recommendations for men and women, including facial hair considerations. Per-shape breakdowns: [oval](https://thefacereport.com/guides/oval-face-hairstyles), [round](https://thefacereport.com/guides/round-face-hairstyles), [square](https://thefacereport.com/guides/square-face-hairstyles), [heart](https://thefacereport.com/guides/heart-face-hairstyles), [diamond](https://thefacereport.com/guides/diamond-face-hairstyles), [oblong](https://thefacereport.com/guides/oblong-face-hairstyles).
 - [Face Shape Report — Hairstyle Finder](https://faceshapereport.com/hairstyle-finder) - Eighteen cuts sorted by the face shape they flatter, each with the reason it works rather than just a picture.
-- [The Art of Manliness — Best Haircut for Face Shape](https://www.artofmanliness.com/style/hair/the-best-haircut-for-your-face-shape/) - Comprehensive men's guide to matching haircuts to face shapes.
+- [The Art of Manliness — Best Haircut for Face Shape](https://www.artofmanliness.com/style/grooming/the-best-haircut-for-your-face-shape/) - Comprehensive men's guide to matching haircuts to face shapes.
 - [FashionBeans — How to Choose Right Haircut](https://www.fashionbeans.com/article/how-to-choose-right-haircut-for-face-shape/) - Detailed guide with visual examples for each face shape.
-- [Alex Costa — Hairstyle by Face Shape](https://alexcostastyle.com/hairstyle-by-face-shape/) - Interactive tool from popular men's grooming YouTuber.
 
 ---
 
@@ -189,11 +188,15 @@ Evidence-based guides on specific facial features and techniques.
 
 ### Key Concepts
 
-- **Facial Thirds** — The face is divided into three roughly equal vertical zones: hairline to brow, brow to nose base, nose base to chin. Deviations from equal thirds contribute to perceived face shape.
-- **Facial Fifths** — The face is divided into five equal horizontal zones, each approximately one eye-width wide.
-- **FWHR** — Facial width-to-height ratio. Measured from cheekbone to cheekbone (width) vs. upper lip to brow (height). Studied extensively in social perception research.
-- **Canthal Tilt** — The angle between the inner and outer corner of the eye. Positive tilt (outer corner higher) is the common baseline; the term entered mainstream use through online aesthetics communities.
-- **Golden Ratio (Phi)** — 1.618:1. When facial proportions approximate this ratio, faces are often perceived as more harmonious — though cultural standards and individual preference matter as much as math.
+**Facial Thirds**: The face is divided into three roughly equal vertical zones: hairline to brow, brow to nose base, nose base to chin. Deviations from equal thirds contribute to perceived face shape.
+
+**Facial Fifths**: The face is divided into five equal horizontal zones, each approximately one eye-width wide.
+
+**FWHR**: Facial width-to-height ratio. Measured from cheekbone to cheekbone (width) vs. upper lip to brow (height). Studied extensively in social perception research.
+
+**Canthal Tilt**: The angle between the inner and outer corner of the eye. Positive tilt (outer corner higher) is the common baseline; the term entered mainstream use through online aesthetics communities.
+
+**Golden Ratio (Phi)**: 1.618:1. When facial proportions approximate this ratio, faces are often perceived as more harmonious — though cultural standards and individual preference matter as much as math.
 
 ---
 
@@ -203,9 +206,9 @@ Tools and libraries for building your own face analysis applications.
 
 ### Face Landmark Detection
 
-- [MediaPipe Face Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) - Google's official solution. Detects 478 3D face landmarks plus blendshape scores for facial expressions.
-  - [Python Guide](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python)
-  - [JavaScript / Web Guide](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js)
+- [MediaPipe Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker) - Google's official solution. Detects 478 3D face landmarks plus blendshape scores for facial expressions.
+  - [Python Guide](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/python)
+  - [JavaScript / Web Guide](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/web_js)
 - [MediaPipe GitHub](https://github.com/google-ai-edge/mediapipe) - Source code, models, and examples.
 - [face-api.js](https://github.com/justadudewhohacks/face-api.js/) - JavaScript face detection and recognition built on TensorFlow.js. 68-point landmarks, tiny 190KB model.
 - [face-api.js (vladmandic fork)](https://github.com/vladmandic/face-api) - Actively maintained fork with face detection, rotation tracking, age/gender/emotion prediction.
@@ -219,15 +222,15 @@ Tools and libraries for building your own face analysis applications.
 
 ## Books
 
-- *Survival of the Prettiest: The Science of Beauty* — Nancy Etcoff. Harvard psychologist's landmark work on the biology of beauty. Covers facial symmetry, averageness, and evolutionary basis of attractiveness.
-- *Beauty Pays: Why Attractive People Are More Successful* — Daniel S. Hamermesh. Economist's data-driven analysis of beauty's financial impact. Attractive workers earn ~4% more; the "ugly penalty" is ~13%.
+- [Survival of the Prettiest](https://en.wikipedia.org/wiki/Survival_of_the_Prettiest) - Nancy Etcoff. A Harvard psychologist on the biology of beauty: facial symmetry, averageness, and the evolutionary basis of attractiveness.
+- [Beauty Pays](https://books.google.com/books?vid=ISBN9780691158761) - Daniel S. Hamermesh. An economist's data-driven analysis of what looks are worth in pay and hiring.
 
 ---
 
 ## YouTube
 
-- [QOVES Studio](https://www.youtube.com/@qovesstudio) - 900K+ subscribers. Science-based facial aesthetics analysis. Videos like "What makes Timothée Chalamet attractive?" Deep dives into facial proportions and perception.
-- [Alex Costa](https://www.youtube.com/@AlexCosta) - Men's grooming and face-shape-based hairstyle recommendations. Created the Forte Series haircare line.
+- [QOVES Studio](https://www.youtube.com/@qovesstudio) - Facial aesthetics analysis with deep dives into facial proportions and perception.
+- [Alex Costa](https://www.youtube.com/@AlexCosta) - Men's grooming and hairstyle recommendations by face shape.
 - [Brett Maverick](https://www.youtube.com/@BrettMaverick) - Practical self-improvement and looksmaxxing tips from a male model.
 
 ---
@@ -236,7 +239,7 @@ Tools and libraries for building your own face analysis applications.
 
 ### Reddit
 
-- [r/TrueRateMe](https://www.reddit.com/r/truerateme/) - 263K+ members. Structured face rating with a defined scale. Strict moderation.
+- [r/TrueRateMe](https://www.reddit.com/r/truerateme/) - Structured face rating with a defined scale. Strict moderation.
 - [r/looksmaxxing](https://www.reddit.com/r/looksmaxxing/) - General looksmaxxing — improving physical appearance through various methods.
 - [r/Mewing](https://www.reddit.com/r/Mewing/) - Focused on mewing technique (tongue posture) for jawline and facial development.
 - [r/orthotropics](https://www.reddit.com/r/orthotropics/) - Guiding facial growth through proper tongue position, breathing, and swallowing patterns.
@@ -249,32 +252,10 @@ Tools and libraries for building your own face analysis applications.
 
 ---
 
-## Contributing
-
-Contributions welcome! If you know of a face analysis tool, research paper, or resource that belongs here, please open an issue or submit a pull request.
-
-**Guidelines:**
-
-- Must be genuinely useful for face shape analysis, facial proportions, or related grooming decisions
-- Include a brief description of what it does
-- No affiliate links
-
----
-
 ## Further Reading
 
-- [The Golden Ratio in Faces: What 1.618 Actually Tells You (And What It Doesn't)](https://medium.com/@dicktracey909/the-golden-ratio-in-faces-what-1-618-actually-tells-you-and-what-it-doesnt-09953eb419e8) - The science behind facial proportion analysis and what the research actually says
+- [The Golden Ratio in Faces: What 1.618 Actually Tells You (And What It Doesn't)](https://medium.com/@dicktracey909/the-golden-ratio-in-faces-what-1-618-actually-tells-you-and-what-it-doesnt-09953eb419e8) - The science behind facial proportion analysis and what the research actually says.
 
-## Connect
+## Contributing
 
-- [The Face Report](https://thefacereport.com) — Free AI face shape detection and facial analysis
-- [All Tools](https://thefacereport.com/tools) — Every analyzer and AI preview in one place
-- [Face Shape Detector](https://thefacereport.com/tools/face-shape) — Detect your face shape instantly
-- [Golden Ratio Calculator](https://thefacereport.com/tools/golden-ratio) — Measure your facial proportions
-- [All Links](https://linktr.ee/thefacereport) — The Face Report link hub
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the maintainers have waived all copyright and related rights to this work.
+Contributions welcome. Read the [contribution guidelines](contributing.md) first.
