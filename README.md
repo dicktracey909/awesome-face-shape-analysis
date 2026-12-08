@@ -265,6 +265,7 @@ Aggregate figures from real face analyses, with the method stated.
 
 - [Face Shape Statistics 2026](https://thefacereport.com/guides/face-shape-statistics) - Shares of all six face shapes across 2,048,842 analyses (1 August to 31 October 2026), symmetry score bands, the method and a CSV.
 - [Facial Measurement Norms](https://thefacereport.com/guides/facial-measurement-norms) - Percentiles for twelve measurements across 36,895 analyses: canthal tilt, fWHR, eye spacing, face length-to-width, nose and lip ratios.
+- [Facial Measurement Norms & Face Shape Statistics (GitHub Dataset)](https://github.com/TaroSchenker/facial-measurement-norms) - Downloadable CC BY 4.0 JSON and CSV dataset packaging The Face Report Engine v4 norms (36,895 analyses), 2M+ face shape and symmetry tables, and MediaPipe 478-landmark definitions.
 - [Facial Analysis Study](https://thefacereport.com/guides/face-analysis-study) - Average symmetry and harmony scores, the most common face shape, and how rare a 90+ harmony score is, from 43,183 analyses.
 - [Attraction Statistics 2026](https://thefacereport.com/guides/find-your-type-statistics) - 4,502,629 taps on AI-generated faces in 48,356 runs of Find Your Type: tap rates by age, hair, eyes and beards, how far two people agree, 17 countries, method and CSVs.
 
