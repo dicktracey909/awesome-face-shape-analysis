@@ -153,8 +153,8 @@ Tools that show you a possible change on your own photo before you commit to it.
 
 Face analysis and improvement apps for iOS and Android.
 
-- [Chisel](https://thefacereport.com/chisel) - Looksmaxxing app for men with a plan instead of a rating: three tasks a day, one photo a day and a 90-day plan for jawline, skin, hair, eyes and grooming. Photos stay on the phone. iOS & Android.
-- [Face Garden](https://thefacereport.com/face-garden) - Free face yoga app that checks each movement with the camera on your own phone. No account, no ads, no tracking. iOS.
+- [Chisel](https://thefacereport.com/chisel) - Looksmaxxing app for men with a plan instead of a rating: three tasks a day, one photo a day and a 90-day plan for jawline, skin, hair, eyes and grooming. Photos stay on the phone. [App Store](https://apps.apple.com/us/app/chisel-jawline-face-routine/id6807934842).
+- [Face Garden](https://thefacereport.com/face-garden) - Free face yoga app that checks each movement with the camera on your own phone. No account, no ads, no tracking. [App Store](https://apps.apple.com/us/app/face-garden-face-yoga/id6804038249).
 - [BeautyScan](https://apps.apple.com/us/app/beautyscan-ai-beauty-scanner/id1249757954) - Golden ratio mask, attractiveness score, face reading, and beauty tips. iOS & Android.
 - [Golden Ratio: Face Symmetry](https://apps.apple.com/us/app/golden-ratio-face-symmetry/id1184258928) - Uses Phi 1.618 golden ratio mask to analyze facial feature alignment. iOS.
 - [Golden Ratio Face Analyzer AI](https://apps.apple.com/us/app/golden-ratio-face-analyzer-ai/id1535773011) - AI-powered golden ratio analysis with hairstyle and makeup recommendations. iOS.
