@@ -171,6 +171,7 @@ Choosing the right hairstyle for your face shape is one of the most practical ap
 - [Should I Get Bangs?](https://thefacereport.com/tools/should-i-get-bangs) - Measures your forehead's share of your face, your face shape and forehead width, adds hair texture, cowlicks and glasses, and names the fringe to ask for: curtain, side-swept, blunt or wispy.
 - [Beard Styles for Your Face Shape](https://thefacereport.com/guides/beard-styles-face-shape) - The best beard styles for each of the six face shapes, the balance rule barbers use, and what to avoid.
 - [Norwood Scale](https://thefacereport.com/guides/norwood-scale) - Hair loss stages 1 to 7 with a chart, mature vs receding hairlines, the six hairline types and a four-question self-check.
+- [Norwood Report](https://norwoodreport.com/) - Free in-browser hairline stage checker from a photo plus straightforward guides on buzzing, shaving, treatments and transplant costs. Nothing is uploaded.
 - [Face Shape Report: Hairstyle Finder](https://faceshapereport.com/hairstyle-finder) - Eighteen cuts sorted by the face shape they flatter, each with the reason it works rather than just a picture.
 - [The Art of Manliness: Best Haircut for Face Shape](https://www.artofmanliness.com/style/grooming/the-best-haircut-for-your-face-shape/) - Comprehensive men's guide to matching haircuts to face shapes.
 - [FashionBeans: How to Choose the Right Haircut](https://www.fashionbeans.com/article/how-to-choose-right-haircut-for-face-shape/) - Detailed guide with visual examples for each face shape.
